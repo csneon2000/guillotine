@@ -191,3 +191,4 @@ This creates an optimized production build in `client/build/`.
 
 For easiest deployment, I recommend **Heroku** or **Railway** as they handle most of the configuration automatically and offer free tiers.
 
+
